@@ -602,13 +602,13 @@
       "name": "adrien9-m2",
       "operator": "0xadrien9",
       "miner": "5DvKP6D9HQs41ixz74mqNcQJ4X3L9BcuzWU8qj6Pco1XA6GY",
-      "endpoint": "https://62-169-158-96.sslip.io",
+      "endpoint": "https://m2.adnadn.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200
+      "maxDurationSeconds": 2400
     },
     {
       "name": "dukgu121-5060ti",
